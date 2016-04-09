@@ -2,11 +2,11 @@ Welcome to the Studie wiki! From here you can view progress updates and guides a
 
 # Developer Diaries
 
-# Guides
+## Guides
 * Linking Your Quizlet Account
 * Finding a Set
 
-# About
+### About
 * The Genius Project
 * Timeline
 * Dedication
