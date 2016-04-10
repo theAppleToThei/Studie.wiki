@@ -8,5 +8,5 @@ Welcome to the Studie wiki! From here you can view progress updates and guides a
 
 ## About
 * The Genius Project
-* Timeline
+* [Timeline](https://lh3.googleusercontent.com/ruxQmxz4ahaNihDl035ds5NECfrbD7fdit084VjuTl_4kvCrxiQ3NfANwhoSp5fbGF2VFg=w2560-h1338)
 * Dedication
