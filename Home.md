@@ -3,7 +3,7 @@ Welcome to the Studie wiki! From here you can view progress updates and guides a
 ## Developer Diaries
 
 ## Guides
-* Linking Your Quizlet Account
+* [Linking Your Quizlet Account](https://github.com/theAppleToThei/Studie/wiki/Linking-Your-Quizlet-Account)
 * Finding a Set
 
 ## About
