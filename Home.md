@@ -9,6 +9,7 @@ Welcome to the Studie wiki! From here you can view progress updates and guides a
 
 ## About
 * [Developer Diaries](http://projectstudie.weebly.com/developer-diaries)
+* [Join the Beta](https://play.google.com/apps/testing/com.techtalk4geeks.studie)
 * The Genius Project
 * [Timeline](https://lh3.googleusercontent.com/ruxQmxz4ahaNihDl035ds5NECfrbD7fdit084VjuTl_4kvCrxiQ3NfANwhoSp5fbGF2VFg=w2560-h1338)
 * Dedication
