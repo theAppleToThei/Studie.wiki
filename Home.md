@@ -6,6 +6,9 @@ Welcome to the Studie wiki! From here you can view progress updates and guides a
 * [Linking Your Quizlet Account](https://github.com/theAppleToThei/Studie/wiki/Linking-Your-Quizlet-Account)
 * Finding a Set
 
+## Classes
+* QuizletSet
+
 ## About
 * The Genius Project
 * [Timeline](https://lh3.googleusercontent.com/ruxQmxz4ahaNihDl035ds5NECfrbD7fdit084VjuTl_4kvCrxiQ3NfANwhoSp5fbGF2VFg=w2560-h1338)
