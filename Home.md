@@ -2,12 +2,12 @@ Welcome to the Studie wiki! From here you can view progress updates and guides a
 
 ## Developer Diaries
 
+## Classes
+* [QuizletSet](https://github.com/theAppleToThei/Studie/wiki/QuizletSet)
+
 ## Guides
 * [Linking Your Quizlet Account](https://github.com/theAppleToThei/Studie/wiki/Linking-Your-Quizlet-Account)
 * Finding a Set
-
-## Classes
-* [QuizletSet](https://github.com/theAppleToThei/Studie/wiki/QuizletSet)
 
 ## About
 * The Genius Project
