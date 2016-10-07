@@ -12,6 +12,6 @@ The description of the set of obtained from the Quizlet API. This is an optional
 `description = jsonOb.getString("description");`
 
 ### String URL
-The URL of the set of obtained from the Quizlet API. This is a required attribute and may never be left blank. Defined in the constructor. Always starts with `https://quizlet.com/`
+The URL of the set of obtained from the Quizlet API. This is a required attribute and may never be left blank. Defined in the constructor. Always starts with `https://quizlet.com/`.
 
 `URL = "https://quizlet.com" + jsonOb.getString("url");`
