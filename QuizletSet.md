@@ -20,3 +20,8 @@ The URL of the set obtained from the Quizlet API. This is a required attribute a
 The ID of the set obtained from the Quizlet API. This is a required attribute and may never be left blank. Defined in the constructor. Although the value consists of numbers, the value is in a String for reasons such as concatenation. 
 
 `String id = jsonOb.getString("id");`
+
+### int termCount
+The number of terms in the set obtained from the Quizlet API. This is a required attribute and may never be left blank. Defined in the constructor. The term count will always be equal to the lengths of both `ArrayList<String> terms` and `ArrayList<String> definitions`.
+
+`termCount = Integer.parseInt(jsonOb.getString("term_count"));`
