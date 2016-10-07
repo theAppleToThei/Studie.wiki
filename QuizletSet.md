@@ -2,16 +2,21 @@ A QuizletSet holds the basic information for a set created in Quizlet. It is cre
 
 ## Attributes
 ### String title
-The title of the set of obtained from the Quizlet API. The most user-friendly way to identify a QuizletSet. This is a required attribute and may never be never blank. Defined in the constructor.
+The title of the set obtained from the Quizlet API. The most user-friendly way to identify a QuizletSet. This is a required attribute and may never be never blank. Defined in the constructor.
 
-`title = jsonOb.getString("title");`
+`String title = jsonOb.getString("title");`
 
 ### String description
-The description of the set of obtained from the Quizlet API. This is an optional attribute and may be left blank. Defined in the constructor.
+The description of the set obtained from the Quizlet API. This is an optional attribute and may be left blank. Defined in the constructor.
 
-`description = jsonOb.getString("description");`
+`String description = jsonOb.getString("description");`
 
 ### String URL
-The URL of the set of obtained from the Quizlet API. This is a required attribute and may never be left blank. Defined in the constructor. Always starts with `https://quizlet.com/`.
+The URL of the set obtained from the Quizlet API. This is a required attribute and may never be left blank. Defined in the constructor. Always starts with `https://quizlet.com/`. Although the value consists of a valid URL, the value is in a String for reasons such as concatenation. 
 
-`URL = "https://quizlet.com" + jsonOb.getString("url");`
+`String URL = "https://quizlet.com" + jsonOb.getString("url");`
+
+### String id
+The ID of the set obtained from the Quizlet API. This is a required attribute and may never be left blank. Defined in the constructor. Although the value consists of numbers, the value is in a String for reasons such as concatenation. 
+
+`String id = jsonOb.getString("id");`
