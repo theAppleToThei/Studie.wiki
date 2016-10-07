@@ -1,4 +1,3 @@
-# QuizletSet
 A QuizletSet holds the basic information for a set created in Quizlet. It is created through a String with the contents of a JSON retrieved using the Quizlet API. 
 
 ## Attributes
