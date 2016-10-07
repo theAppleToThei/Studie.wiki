@@ -7,7 +7,7 @@ Welcome to the Studie wiki! From here you can view progress updates and guides a
 * Finding a Set
 
 ## Classes
-* QuizletSet
+* [QuizletSet](https://github.com/theAppleToThei/Studie/wiki/QuizletSet)
 
 ## About
 * The Genius Project
