@@ -1,7 +1,5 @@
 Welcome to the Studie wiki! From here you can view progress updates and guides about the Studie app. 
 
-## Developer Diaries
-
 ## Classes
 * [QuizletSet](https://github.com/theAppleToThei/Studie/wiki/QuizletSet)
 
